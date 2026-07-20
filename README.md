@@ -1,5 +1,10 @@
 # 📊 Bank Customer Churn Analysis
 
+![Python](https://img.shields.io/badge/Python-3.12-blue)
+![SQL](https://img.shields.io/badge/SQL-MySQL-orange)
+![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow)
+![Status](https://img.shields.io/badge/Project-Completed-brightgreen)
+
 An end-to-end Data Analytics project that analyzes customer churn using **Python, SQL (MySQL), and Power BI**. The project focuses on data cleaning, exploratory data analysis (EDA), SQL analysis, and an interactive Power BI dashboard to generate business insights that can help banks reduce customer churn.
 
 ---
