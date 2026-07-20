@@ -140,7 +140,7 @@ The interactive dashboard includes:
 
 # 📌 Key Business Insights
 
-- Churn Rate: 20.37%
+- Churn Rate: **20.37%**
 - Germany has the highest customer churn rate.
 - Customers aged **50+** show significantly higher churn.
 - Inactive members are more likely to leave the bank.
